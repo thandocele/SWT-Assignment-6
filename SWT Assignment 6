@@ -1,0 +1,101 @@
+Assignment 6: Defect Management
+
+
+In this assignment, you'll dive into Defect Management in software testing. 🚀 You'll learn about the defect lifecycle 🔄 and why early defect identification is key to maintaining high software quality 🛠️. Explore the different methods of identifying defects 🔍, and understand the importance of logging defects for effective management 📋. Ready to master defect management? Let's get started! 😎
+ What Is Defect Management?
+Defect Management is the systematic process of identifying, logging, prioritizing, tracking, and resolving defects (bugs) throughout the software development lifecycle. It ensures that defects are addressed promptly and efficiently, leading to higher software quality and user satisfaction.
+Katalon
++1
+MoldStud
++1
+
+🔄 The Defect Lifecycle
+The Defect Lifecycle outlines the various stages a defect goes through from identification to closure:
+
+Identification: A defect is detected during testing or reported by users.
+
+Logging: The defect is documented in a defect tracking system with details like severity, priority, steps to reproduce, and environment information.
+
+Triage: A cross-functional team assesses the defect's impact and assigns priority and ownership.
+CatWatchDog
++1
+Katalon
++1
+
+Resolution: Developers work on fixing the defect by modifying code or configurations.
+CatWatchDog
++1
+GeeksforGeeks
++1
+
+Retesting: QA verifies that the defect is fixed and that no new issues are introduced.
+
+Closure: Once verified, the defect is closed, and the resolution is documented.
+softwaretestingclass.com
++5
+testquality.com
++5
+TutorialsPoint
++5
+
+This structured approach helps teams maintain quality, prioritize efforts, and build a feedback loop for continuous improvement. 
+CatWatchDog
+
+🔍 Methods of Identifying Defects
+Defects can be identified through various methods:
+
+Manual Testing: Testers execute test cases to find defects.
+Katalon
+
+Automated Testing: Automated scripts run tests to detect defects.
+
+Static Analysis: Tools analyze code for potential defects without executing it.
+
+User Feedback: End-users report issues encountered during usage.
+Baeldung
++1
+CatWatchDog
++1
+
+Code Reviews: Developers review each other's code to spot defects.
+Katalon
+
+Early identification of defects is crucial as it reduces the cost and effort of fixing them later in the development process.
+
+📋 Importance of Logging Defects
+Logging defects is vital for:
+
+Traceability: Keeps a record of all defects and their resolutions.
+
+Accountability: Assigns ownership to individuals or teams.
+testquality.com
+
+Prioritization: Helps in assessing the severity and impact of defects.
+
+Analysis: Facilitates trend analysis to improve future development processes.
+Katalon
+
+Communication: Ensures all stakeholders are informed about defect status and resolutions.
+
+Effective defect logging leads to better defect tracking, more consistent releases, and stronger collaboration among teams. 
+Katalon
+
+✅ Best Practices for Defect Management
+Use Standardized Templates: Ensure consistent and comprehensive defect documentation.
+
+Prioritize Defects: Address critical defects first to minimize impact.
+
+Foster Collaboration: Encourage communication between developers, testers, and business analysts.
+eminmuhammadi.com
++1
+testquality.com
++1
+
+Leverage Automation: Implement automated testing to identify defects early.
+eminmuhammadi.com
++1
+testquality.com
++1
+
+Monitor Defect Trends: Analyze defect data to identify recurring issues and improve processes
+
